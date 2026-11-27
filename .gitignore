@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Server-only credentials and generated account/file metadata
+certs/key.pem
+users.json
+metadata.json
+server.log
+
+# Uploaded user content; retain the directory placeholder
+shared_files/*
+!shared_files/.gitkeep
